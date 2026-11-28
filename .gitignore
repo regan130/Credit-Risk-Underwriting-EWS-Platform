@@ -1,0 +1,7 @@
+data/raw/
+data/processed/historical_train_test.parquet
+data/processed/active_loans_features.parquet
+__pycache__/
+*.ipynb_checkpoints/
+.env
+.DS_Store
